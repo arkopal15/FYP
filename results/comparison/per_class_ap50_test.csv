@@ -1,0 +1,8 @@
+class,Baseline YOLO26n,YOLO26n + CBAM (Neck),YOLO26n + CBAM (Full),YOLO26n + ResCBAM (Neck)
+fish,0.7453,0.7364,0.786,0.7498
+jellyfish,0.8629,0.9044,0.8955,0.8613
+penguin,0.7593,0.812,0.8002,0.7821
+puffin,0.584,0.5235,0.5406,0.5337
+shark,0.8152,0.8051,0.8102,0.7849
+starfish,0.9917,0.9343,0.901,0.9368
+stingray,0.9434,0.9395,0.9259,0.9196

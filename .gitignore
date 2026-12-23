@@ -1,0 +1,20 @@
+# Python virtual environment (recreate via requirements.txt)
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Raw dataset (download from Roboflow: brad-dwyer/aquarium-combined v6)
+Aquarium Combined.v6i.yolo26.zip
+data/
+
+# Auto-generated caches & scratch outputs
+configs/_pretrained/
+configs/_scaled/
+/runs/
+*.pt
+!results/runs/*/weights/best.pt
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db

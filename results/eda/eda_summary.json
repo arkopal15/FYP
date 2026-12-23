@@ -1,0 +1,77 @@
+{
+  "classes": {
+    "0": "fish",
+    "1": "jellyfish",
+    "2": "penguin",
+    "3": "puffin",
+    "4": "shark",
+    "5": "starfish",
+    "6": "stingray"
+  },
+  "total_images": 638,
+  "total_boxes": 4819,
+  "size_buckets_640": {
+    "medium": 2753,
+    "large": 1064,
+    "small": 1002
+  },
+  "splits": [
+    {
+      "split": "train",
+      "num_images": 448,
+      "num_boxes": 3328,
+      "missing_labels": 0,
+      "empty_labels": 1,
+      "corrupt_images": 0,
+      "invalid_boxes": 0,
+      "avg_boxes_per_image": 7.43,
+      "class_instances": {
+        "fish": 1965,
+        "jellyfish": 385,
+        "penguin": 330,
+        "puffin": 175,
+        "shark": 259,
+        "starfish": 78,
+        "stingray": 136
+      }
+    },
+    {
+      "split": "valid",
+      "num_images": 127,
+      "num_boxes": 909,
+      "missing_labels": 0,
+      "empty_labels": 0,
+      "corrupt_images": 0,
+      "invalid_boxes": 0,
+      "avg_boxes_per_image": 7.16,
+      "class_instances": {
+        "fish": 459,
+        "jellyfish": 155,
+        "penguin": 104,
+        "puffin": 74,
+        "shark": 57,
+        "starfish": 27,
+        "stingray": 33
+      }
+    },
+    {
+      "split": "test",
+      "num_images": 63,
+      "num_boxes": 582,
+      "missing_labels": 0,
+      "empty_labels": 0,
+      "corrupt_images": 0,
+      "invalid_boxes": 2,
+      "avg_boxes_per_image": 9.24,
+      "class_instances": {
+        "fish": 249,
+        "jellyfish": 154,
+        "penguin": 82,
+        "puffin": 35,
+        "shark": 36,
+        "starfish": 11,
+        "stingray": 15
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+# Core deep learning (install PyTorch CUDA 12.8 build separately for RTX 5060 Blackwell support)
+# pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+
+ultralytics>=8.4.0
+numpy>=1.26.0
+pandas>=2.2.0
+matplotlib>=3.8.0
+seaborn>=0.13.0
+opencv-python>=4.10.0
+pillow>=10.3.0
+pyyaml>=6.0.1
+scipy>=1.13.0
+scikit-learn>=1.5.0
+tqdm>=4.66.0
+streamlit>=1.38.0
