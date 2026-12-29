@@ -118,6 +118,7 @@ Same YAML blueprint, different multipliers `[depth, width, max_channels]`:
 
 ---
 
+
 ## Part 4: Understanding CBAM (Convolutional Block Attention Module)
 
 **Paper:** Woo et al., *"CBAM: Convolutional Block Attention Module"*, ECCV 2018.
